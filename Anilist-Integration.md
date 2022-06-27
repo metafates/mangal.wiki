@@ -46,10 +46,9 @@ Awesome! Last step left.
 
  7. Done! 🥳
 
-Now whenever you will read chapter it will by synced with your Anilist profile
+Now whenever you will read chapter it will by synced with your Anilist profile. You can also enable `mark_downloaded = true` to mark downloaded chapters as read too
 
 ## Quick Demo
-
 
 https://user-images.githubusercontent.com/62389790/175824658-2e52dc9d-e84c-42da-a09d-f39e5dbe0479.mov
 
