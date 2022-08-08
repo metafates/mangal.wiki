@@ -17,7 +17,7 @@ you must register your application on Anilist
 
 4. Press Save and do not close this window. You will need that secret and id
 
-5. Now synchronization with Anilist can be enabled by running mangal integration anilist. Follow the prompts!
+5. Now synchronization with Anilist can be enabled by running `mangal integration anilist`. Follow the prompts!
 
 6. Done! 🥳
 
