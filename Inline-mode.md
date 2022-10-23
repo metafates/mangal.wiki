@@ -1,0 +1,21 @@
+Inline mode is intended to be used inside various scripts.
+
+## Examples
+
+Search for "death note" manga using Manganato source and print results to stdout in json format
+
+```shell
+mangal inline -S "Manganato" --query "death note" --json
+```
+
+Download first 3 chapters of "Bleach" from Mangapill in CBZ format
+
+```shell
+mangal inline -S Mangapill --query "bleach" --manga first --chapters first --download
+```
+
+Use different anilist manga (id 97852) for all mangas with title "Komi-San Wa Komyushou Desu"
+
+```shell
+mangal inline anilist set --name "Komi-San Wa Komyushou Desu" --id 97852
+```
