@@ -1,3 +1,1 @@
 Welcome to the mangal wiki!
-
-Here be dragons...
