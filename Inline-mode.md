@@ -11,7 +11,7 @@ mangal inline -S "Manganato" --query "death note" --json
 Download first 3 chapters of "Bleach" from Mangapill in CBZ format
 
 ```shell
-mangal inline -S Mangapill --query "bleach" --manga first --chapters first --download
+mangal inline -S Mangapill --query "bleach" --manga first --chapters first --download --format cbz
 ```
 
 Use different anilist manga (id 97852) for all mangas with title "Komi-San Wa Komyushou Desu"
