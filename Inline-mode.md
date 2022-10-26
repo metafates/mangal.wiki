@@ -8,7 +8,7 @@ Search for "death note" manga using Manganato source and print results to stdout
 mangal inline -S "Manganato" --query "death note" --json
 ```
 
-Download first 3 chapters of "Bleach" from Mangapill in CBZ format (indices start from 0 for selectors)
+Download the first 3 chapters of "Bleach" from Mangapill in CBZ format (indices start from 0 for selectors)
 
 ```shell
 mangal inline -S Mangapill --query "bleach" --manga first --chapters 0-2 --download --format cbz
