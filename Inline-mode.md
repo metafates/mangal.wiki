@@ -1,6 +1,6 @@
 Inline mode is intended to be used inside various scripts.
 
-## Examples
+## Command Examples
 
 Search for "death note" manga using Manganato source and print results to stdout in json format
 
@@ -20,7 +20,7 @@ Use different anilist manga (id 97852) for all mangas with the title "Komi-San W
 mangal inline anilist set --name "Komi-San Wa Komyushou Desu" --id 97852
 ```
 
-## JSON Output Example
+## JSON Output Examples
 
 ```shell
 mangal inline -S Mangapill --query "death note" --manga first --chapters 0 --populate-pages --json
