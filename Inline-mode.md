@@ -45,6 +45,7 @@ Example output for `mangal inline -S Mangapill --query "death note" --manga firs
               "Index": 0,
               "Extension": ".jpg"
             }
+            // other pages...
           ]
         }
       ],
