@@ -14,7 +14,7 @@ Download the first 3 chapters of "Bleach" from Mangapill in CBZ format (indices 
 mangal inline -S Mangapill --query "bleach" --manga first --chapters 0-2 --download --format cbz
 ```
 
-Use different anilist manga (id 97852) for all mangas with title "Komi-San Wa Komyushou Desu"
+Use different anilist manga (id 97852) for all mangas with the title "Komi-San Wa Komyushou Desu"
 
 ```shell
 mangal inline anilist set --name "Komi-San Wa Komyushou Desu" --id 97852
