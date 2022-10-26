@@ -22,7 +22,12 @@ mangal inline anilist set --name "Komi-San Wa Komyushou Desu" --id 97852
 
 ## JSON Output Example
 
-Example output for `mangal inline -S Mangapill --query "death note" --manga first -c 0 -p -j`
+```shell
+mangal inline -S Mangapill --query "death note" --manga first --chapter 0 --populate-pages --json
+```
+
+<details>
+<summary>Output</summary>
 
 ```json
 {
@@ -116,4 +121,265 @@ Example output for `mangal inline -S Mangapill --query "death note" --manga firs
   ]
 }
 ```
+</details>
 
+
+```shell
+# Chainsaw Man https://anilist.co/manga/105778/
+mangal inline anilist search --id 105778
+```
+
+<details>
+<summary>Output</summary>
+
+```json
+{
+  "url": "",
+  "title": {
+    "romaji": "Chainsaw Man",
+    "english": "Chainsaw Man",
+    "native": "チェンソーマン"
+  },
+  "id": 105778,
+  "description": "The name says it all! Denji's life of poverty is changed forever when he merges with his pet chainsaw dog, Pochita! Now he's living in the big city and an official Devil Hunter. But he's got a lot to learn about his new job and chainsaw powers!<br>\n<br>\n(Source: MANGA Plus)<br>\n<br>\n<i>Notes:<br>\n- Nominated for the 2020 Manga Taisho Award.<br>\n- Winner of the 2021 Kono Manga ga Sugoi Award.<br>\n- Winner of the 66th Shogakukan Manga Award in the shounen category.<br>\n- Winner of the 2021 Harvey Award for Best Manga.<br>\n- Chapters 1-97 were released in Weekly Shounen Jump from Dec 3, 2018 to Dec 13, 2020. The series resumed from Ch. 98 in Shounen Jump+ on July 12, 2022</i>",
+  "coverImage": {
+    "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105778-82gwrvQV6OBc.png"
+  },
+  "tags": [
+    {
+      "name": "Demons"
+    },
+    {
+      "name": "Urban Fantasy"
+    },
+    {
+      "name": "Gore"
+    },
+    {
+      "name": "Male Protagonist"
+    },
+    {
+      "name": "Body Horror"
+    },
+    {
+      "name": "Cosmic Horror"
+    },
+    {
+      "name": "Tragedy"
+    },
+    {
+      "name": "Survival"
+    },
+    {
+      "name": "Urban"
+    },
+    {
+      "name": "Coming of Age"
+    },
+    {
+      "name": "Dissociative Identities"
+    },
+    {
+      "name": "Memory Manipulation"
+    },
+    {
+      "name": "Surreal Comedy"
+    },
+    {
+      "name": "Work"
+    },
+    {
+      "name": "Human Pet"
+    },
+    {
+      "name": "Guns"
+    },
+    {
+      "name": "Monster Boy"
+    },
+    {
+      "name": "Shounen"
+    },
+    {
+      "name": "Assassins"
+    },
+    {
+      "name": "Revenge"
+    },
+    {
+      "name": "Monster Girl"
+    },
+    {
+      "name": "Ensemble Cast"
+    },
+    {
+      "name": "Slapstick"
+    },
+    {
+      "name": "Shapeshifting"
+    },
+    {
+      "name": "Politics"
+    },
+    {
+      "name": "Anti-Hero"
+    },
+    {
+      "name": "Primarily Teen Cast"
+    },
+    {
+      "name": "Afterlife"
+    },
+    {
+      "name": "Nudity"
+    },
+    {
+      "name": "Alternate Universe"
+    },
+    {
+      "name": "Angels"
+    },
+    {
+      "name": "Delinquents"
+    },
+    {
+      "name": "School"
+    },
+    {
+      "name": "Amnesia"
+    },
+    {
+      "name": "Cannibalism"
+    },
+    {
+      "name": "Mafia"
+    },
+    {
+      "name": "War"
+    },
+    {
+      "name": "Meta"
+    },
+    {
+      "name": "Yakuza"
+    },
+    {
+      "name": "Philosophy"
+    },
+    {
+      "name": "Necromancy"
+    },
+    {
+      "name": "Age Gap"
+    },
+    {
+      "name": "Love Triangle"
+    },
+    {
+      "name": "Zombie"
+    },
+    {
+      "name": "Primarily Adult Cast"
+    },
+    {
+      "name": "Found Family"
+    },
+    {
+      "name": "Chimera"
+    },
+    {
+      "name": "LGBTQ+ Themes"
+    },
+    {
+      "name": "Time Skip"
+    }
+  ],
+  "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Horror",
+    "Supernatural"
+  ],
+  "characters": {
+    "nodes": [
+      {
+        "name": {
+          "full": "Denji"
+        }
+      },
+      {
+        "name": {
+          "full": "Power"
+        }
+      },
+      {
+        "name": {
+          "full": "Makima"
+        }
+      },
+      {
+        "name": {
+          "full": "Aki Hayakawa"
+        }
+      },
+      {
+        "name": {
+          "full": "Asa Mitaka"
+        }
+      }
+    ]
+  },
+  "startDate": {
+    "year": 2018,
+    "month": 12,
+    "day": 3
+  },
+  "endDate": {
+    "year": 0,
+    "month": 0,
+    "day": 0
+  },
+  "synonyms": [
+    "CSM",
+    "رجل المنشار",
+    "Человек-бензопила",
+    "체인소 맨",
+    "鏈鋸人",
+    "電鋸人",
+    "电锯人",
+    "链锯人"
+  ],
+  "status": "RELEASING",
+  "idMal": 116778,
+  "siteUrl": "https://anilist.co/manga/105778",
+  "countryOfOrigin": "JP",
+  "externalLinks": [
+    {
+      "url": "https://www.viz.com/shonenjump/chapters/chainsaw-man"
+    },
+    {
+      "url": "https://www.shonenjump.com/j/rensai/chainsaw.html"
+    },
+    {
+      "url": "https://mangaplus.shueisha.co.jp/titles/100037"
+    },
+    {
+      "url": "https://shonenjumpplus.com/episode/10834108156650024834"
+    },
+    {
+      "url": "https://shonenjumpplus.com/episode/3270375685341574016"
+    },
+    {
+      "url": "https://mangaplus.shueisha.co.jp/titles/300002"
+    },
+    {
+      "url": "https://mangaplus.shueisha.co.jp/titles/700011"
+    },
+    {
+      "url": "https://mangaplus.shueisha.co.jp/titles/200098"
+    }
+  ]
+}
+```
+</details>
