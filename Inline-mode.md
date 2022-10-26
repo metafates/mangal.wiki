@@ -23,7 +23,7 @@ mangal inline anilist set --name "Komi-San Wa Komyushou Desu" --id 97852
 ## JSON Output Example
 
 ```shell
-mangal inline -S Mangapill --query "death note" --manga first --chapter 0 --populate-pages --json
+mangal inline -S Mangapill --query "death note" --manga first --chapters 0 --populate-pages --json
 ```
 
 <details>
