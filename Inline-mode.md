@@ -40,7 +40,7 @@ mangal inline schema
 And for anilist search
 
 ```shell
-mangal inline schema
+mangal inline schema --anilist
 ```
 
 You can view a sample JSONs based on those schemas at [json-schema-faker.js.org](https://json-schema-faker.js.org)
