@@ -31,7 +31,7 @@ mangal inline anilist search --name "Chainsaw Man"
 
 ## JSON Output Schemas
 
-You can generate schema by running
+You can generate [JSON Schema](https://json-schema.org) by running
 
 ```shell
 mangal inline schema
